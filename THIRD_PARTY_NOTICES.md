@@ -3,7 +3,6 @@
 | Composant | Licence | Auteurs |
 |---|---|---|
 | React, React DOM | MIT | Meta Platforms, Inc. |
-| Motion | MIT | Motion B.V. |
 | Three.js | MIT | three.js authors |
 | PDF.js | Apache 2.0 | Mozilla Foundation |
 | Mona Sans | SIL Open Font License 1.1 | The Mona Sans Project Authors |
